@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="stylesheet" 
+    href="style.css" >
+    <title>RESTAURANT WEB</title>
+</head>
+
+<body>
+  <div class="container" id="container">
+
+  <!-- PAGE 1: Landing -->
+  <section class="page1">
+    <div class="video-background">
+      <video autoplay muted loop playsinline>
+        <source src="img/assests/videobg.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="overlay"></div>
+    </div>
+    
+    <h1 class="animated-title">Discover Your Perfect Spot</h1>
+
+<div class="cuisine-tags">
+  <span>Indian</span>
+  <span>Italian</span>
+  <span>Mexican</span>
+  <span>Japanese</span>
+</div>
+
+<div class="scroll-down" id="scrollDown">
+  <span>Scroll Down</span>
+</div>
+
+ <button class="start-btn" id="startBtn">Get Started</button>
+  </section>
+
+  <!-- PAGE 2: Main -->
+
+  <header class="logo-header">
+    <div class="logo-container">
+      <h1 class="logo-text">EASYBOOK.CO</h1>
+    </div>
+  </header>
+    <nav>
+        <ul class="nav__links">
+            <li class="link"><a href="#">HOME</a></li>
+            <li class="link"><a href="#">ABOUT US</a></li>
+            <li class="link"><a href="#">CONTACT US</a></li>
+        </ul>
+    </nav>
+    <header class="section__container header__container">
+        <div class="header__image__container">
+    <video class="header-video" autoplay muted loop playsinline>
+        <source src="img/assests/videobg.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="header__overlay"></div>
+    <div class="header__content">
+        <h1>Looking for a restaurant?</h1>
+        <p>Book your favourite restaurant at the best deal.</p>
+    </div>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <section class="section__container-popular__container">
+    <h2 class="section__header">Popular Restaurant</h2>
+    <div class="popular__grid">
+        <!-- Restaurant Card 1 -->
+        <div class="popular__card">
+            <img src="img/assests/chinese.jpeg" alt="The Chinese Restaurant" />
+            <div class="popular__content">
+                <div class="popular__card__header">
+                    <h4>The Chinese Restaurant</h4>
+               
+                </div>
+                <p>Sandakan, Sabah</p>
+            </div>
+            <button class="pre-order-btn" data-restaurant="Maatesh de Bar">Pre-order</button>
+        </div>
+
+        <!-- Restaurant Card 2 -->
+        <div class="popular__card">
+            <img src="img/assests/beach.jpeg" alt="Maatesh de Bar" />
+            <div class="popular__content">
+                <div class="popular__card__header">
+                    <h4>Maatesh de Bar</h4>
+                  
+                </div>
+                <p>George Town, Pulau Pinang</p>
+            </div>
+            <button class="pre-order-btn" data-restaurant="Maatesh de Bar">Pre-order</button>
+        </div>
+
+        <!-- Restaurant Card 3 -->
+        <div class="popular__card">
+            <img src="img/assests/japanese.jpeg" alt="Shinjuku Cuisine" />
+            <div class="popular__content">
+                <div class="popular__card__header">
+                    <h4>Shinjuku Cuisine</h4>
+                
+                </div>
+                <p>Kota Damansara</p>
+            </div>
+            <button class="pre-order-btn" data-restaurant="Shinjuku Cuisine">Pre-order</button>
+        </div>
+
+        <!-- Restaurant Card 4 -->
+        <div class="popular__card">
+            <img src="img/assests/mexican.png" alt="El Matador Restaurant" />
+            <div class="popular__content">
+                <div class="popular__card__header">
+                    <h4>El Matador Restaurant</h4>
+                 
+                </div>
+                <p>Kota Bharu, Kelantan</p>
+            </div>
+            <button class="pre-order-btn" data-restaurant="El Matador Restaurant">Pre-order</button>
+        </div>
+
+        <!-- Restaurant Card 5 -->
+        <div class="popular__card">
+            <img src="img/assests/modern.jpeg" alt="The Ritz-Carlton" />
+            <div class="popular__content">
+                <div class="popular__card__header">
+                    <h4>The Ritz-Carlton</h4>
+                   
+                </div>
+                <p>Tokyo, Japan</p>
+            </div>
+            <button class="pre-order-btn" data-restaurant="The Ritz-Carlton">Pre-order</button>
+        </div>
+
+        <!-- Restaurant Card 6 -->
+        <div class="popular__card">
+            <img src="img/assests/italian.jpg" alt="il Predestinato" />
+            <div class="popular__content">
+                <div class="popular__card__header">
+                    <h4>il Predestinato</h4>
+                    
+                </div>
+                <p>Johor Bharu</p>
+            </div>
+            <button class="pre-order-btn" data-restaurant="il Predestinato">Pre-order</button>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Popup Form -->
+  <div id="preorder-popup" class="popup-overlay">
+    <div class="popup-content">
+      <span id="close-popup" class="close-btn">&times;</span>
+      <h2>Pre-order Form</h2>
+      <form id="preorder-form" action="save_booking.php" method="POST">
+        <div class="form__group">
+          <label>Name</label>
+          <input type="text" name="name" required>
+        </div>
+
+        <div class="form__group">
+          <label>Restaurant</label>
+          <input type="text" name="restaurant" id="restaurant-input" readonly required>
+        </div>
+
+        <div class="form__group">
+          <label>Booking Date</label>
+          <input type="date" name="booking_date" required>
+        </div>
+
+        <div class="form__group">
+          <label>Booking Time</label>
+          <input type="time" name="booking_time" required>
+        </div>
+
+        <div class="form__group">
+          <label>Number of Guests</label>
+          <input type="number" name="guests" min="1" value="1" required>
+        </div>
+
+        <button type="submit" class="reward__btn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+    <section class="client">
+      <div class="section__container client__container">
+        <h2 class="section__header">What our client say</h2>
+        <div class="client__grid">
+          <div class="client__card">
+            <img src="img/assests/client1.png" alt="client" />
+            <p>
+              The booking process was seamless, and the confirmation was
+              instant. I highly recommend WDM&Co for hassle-free hotel bookings.
+            </p>
+          </div>
+          <div class="client__card">
+            <img src="img/assests/client2.png" alt="client" />
+            <p>
+              The website provided detailed about the picture, location and prices.
+            </p>
+          </div>
+          <div class="client__card">
+            <img src="img/assests/client3.png" alt="client" />
+            <p>
+              I was able to book a room within minutes, and the restaurant exceeded
+              my expectations. I appreciate WDM&Co's efficiency and reliability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container">
+      <div class="reward__container">
+        <p>100+ discount codes</p>
+        <h4>Join rewards and discover amazing discounts on your booking</h4>
+        <button class="reward__btn">Join Rewards</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <h3>EASYBOOK.CO</h3>
+          <p>
+            EASYBOOK.CO is a premier restaurant booking website that offers a seamless and
+            convenient way to find and book accommodations worldwide.
+          </p>
+          <p>
+            With a user-friendly interface and a vast selection of restaurant,
+            EASYBOOK.CO aims to provide a stress-free experience for customers
+            seeking the perfect moment.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <p>About Us</p>
+          <p>Our Team</p>
+          <p>Blog</p>
+          <p>Book</p>
+          <p>Contact Us</p>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <p>FAQs</p>
+          <p>Terms & Conditions</p>
+          <p>Privacy Policy</p>
+        </div>
+        <div class="footer__col">
+          <h4>Resources</h4>
+          <p>Social Media</p>
+          <p>Help Center</p>
+          <p>Partnerships</p>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2025 Web Design Mastery. All rights reserved.
+      </div>
+    </footer>
+    <!-- Pre-order Popup -->
+<div id="preorder-popup" class="popup-overlay">
+  <div class="popup-content">
+    <span id="close-popup" class="close-btn">&times;</span>
+    <h2>Pre-order Form</h2>
+    <form id="preorder-form">
+      <div class="form__group">
+        <div class="input__group">
+          <input type="text" name="name" required>
+          <label>Name</label>
+        </div>
+      </div>
+      <div class="form__group">
+        <div class="input__group">
+          <input type="text" name="ic" required>
+          <label>IC Number</label>
+        </div>
+      </div>
+      <div class="form__group">
+        <div class="input__group">
+          <input type="text" name="card" required>
+          <label>Debit/Credit Card Number</label>
+        </div>
+      </div>
+      <div class="form__group">
+        <div class="input__group">
+          <input type="number" name="guests" required>
+          <label>Number of Guests</label>
+        </div>
+      </div>
+      <button type="submit" class="reward__btn">Submit</button>
+    </form>
+  </div>
+</div>
+
+<script>
+    const popup = document.getElementById('preorder-popup');
+    const closeBtn = document.getElementById('close-popup');
+    const preorderBtns = document.querySelectorAll('.pre-order-btn');
+    const restaurantInput = document.getElementById('restaurant-input');
+
+    preorderBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const restaurantName = btn.getAttribute('data-restaurant');
+        restaurantInput.value = restaurantName;
+        popup.style.display = 'flex';
+      });
+    });
+
+    closeBtn.addEventListener('click', () => {
+      popup.style.display = 'none';
+    });
+
+    window.addEventListener('click', (e) => {
+      if (e.target === popup) {
+        popup.style.display = 'none';
+      }
+    });
+  </script>
+
+<script>
+  document.getElementById("scrollDownBtn").addEventListener("click", function () {
+    window.scrollTo({
+      top: window.innerHeight,
+      behavior: 'smooth'
+    });
+  });
+</script>
+
+ 
+<script src="script.js"></script>
+</body>
+</html>
